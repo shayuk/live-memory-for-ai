@@ -26,6 +26,24 @@ test('valid Lite fixture with one open operational item passes', () => {
   assert.equal(result.ok, true, result.errors.join('\n'));
 });
 
+test('missing public-identity provenance gate in AI instructions fails', () => {
+  const root = temporaryValidFixture();
+  const file = path.join(root, 'memory/AI_INSTRUCTIONS.md');
+  fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('PROVENANCE_REQUIRED', 'PROVENANCE_MISSING'));
+  const result = validateInstallation(root);
+  assert.equal(result.ok, false);
+  assert.ok(result.errors.some((error) => error.includes('AI_INSTRUCTIONS does not require provenance')));
+});
+
+test('missing public-identity provenance gate in working rules fails', () => {
+  const root = temporaryValidFixture();
+  const file = path.join(root, 'memory/WORKING_RULES.md');
+  fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('PROVENANCE_REQUIRED', 'PROVENANCE_MISSING'));
+  const result = validateInstallation(root);
+  assert.equal(result.ok, false);
+  assert.ok(result.errors.some((error) => error.includes('WORKING_RULES does not require provenance')));
+});
+
 test('missing fixed file fails', () => {
   const result = validateInstallation(path.join(fixtures, 'missing-file/Live Memory for AI'));
   assert.equal(result.ok, false);
