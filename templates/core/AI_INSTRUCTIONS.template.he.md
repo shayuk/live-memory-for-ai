@@ -1,7 +1,7 @@
 ---
 doc_id: ai-instructions
 locale: he
-content_version: 1.1.0
+content_version: 1.2.0
 paired_with: AI_INSTRUCTIONS.template.md
 runtime_path: memory/AI_INSTRUCTIONS.md
 ---
@@ -21,6 +21,8 @@ runtime_path: memory/AI_INSTRUCTIONS.md
 במהלך העבודה:
 
 - יש להבחין בין ראיה מאומתת, אישור בעלים, תוכנית ומידע לא ידוע.
+- לפני שימוש בפלט ציבורי בטענה על זהות אדם, העסקה, שיוך אקדמי, תפקיד, תואר או הסמכה יש להחיל `PROVENANCE_REQUIRED`. סיכומי זיכרון של הפלטפורמה, אמירות קודמות של AI והסקות שאינן מבוססות הם דיווחים ולא ראיות.
+- יש להמשיך רק על סמך אישור בעלים עדכני או מקור מוסמך; במקרה של סתירה יש לעצור ולבקש אימות.
 - יש לבקש אישור לפני הרחבת היקף הפעולה או חציית גבול אישור.
 - יש לעדכן את Live Memory רק לאחר שינוי מהותי ומבוסס.
 - לאחר כל פעולה מהותית יש לבדוק אם נוצרו `TEMPORARY_CHANGE`,‏ `RESTORE_REQUIRED`,‏ `EXPIRING_ACCESS`,‏ `SUPERSEDED_ARTIFACT`,‏ `OPEN_LOOP` או `BLOCKER`.
