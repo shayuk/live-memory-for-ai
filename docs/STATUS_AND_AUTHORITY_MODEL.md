@@ -12,6 +12,12 @@
 
 A material conflict causes a stop and request for resolution.
 
+## Public identity provenance
+
+Claims about a person's identity, employment, academic affiliation, title, or credential are high-impact public facts. Apply `PROVENANCE_REQUIRED` before using them in public-facing output.
+
+Current explicit owner confirmation or an authoritative source may support the claim. Platform-generated memory summaries, prior AI statements, unsupported inferences, and repeated reports do not become evidence through repetition. If support is missing or sources conflict, keep the claim `REPORTED` or `UNKNOWN`, stop public use, and request verification.
+
 ## Separate dimensions
 
 - **Work status:** `NOT_STARTED`, `IN_PROGRESS`, `READY`, `COMPLETED`, or `CANCELLED`.
