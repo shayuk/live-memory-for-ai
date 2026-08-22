@@ -1,7 +1,7 @@
 ---
 doc_id: working-rules
 locale: en
-content_version: 1.1.0
+content_version: 1.2.0
 paired_with: WORKING_RULES.template.he.md
 runtime_path: memory/WORKING_RULES.md
 ---
@@ -25,6 +25,8 @@ runtime_path: memory/WORKING_RULES.md
 - A completion claim is not verified evidence.
 - An approval authorizes an action; it does not prove a technical result.
 - A verified result changes current state only after `CURRENT_STATE.md` and the evidence index are updated consistently.
+- `PROVENANCE_REQUIRED`: before public-facing use, a claim about a person's identity, employment, academic affiliation, title, or credential requires current owner confirmation or an authoritative source. Platform memory summaries, prior AI statements, and inferences are not evidence.
+- If support is missing or sources conflict, retain the claim as `REPORTED` or `UNKNOWN`, stop public use, and request verification.
 
 ## Consistent update procedure
 
