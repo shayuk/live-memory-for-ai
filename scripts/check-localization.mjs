@@ -22,6 +22,7 @@ const CONTROL_TOKENS = [
   'SUPERSEDED_ARTIFACT',
   'OPEN_LOOP',
   'BLOCKER',
+  'PROVENANCE_REQUIRED',
 ];
 
 function walk(dir) {
