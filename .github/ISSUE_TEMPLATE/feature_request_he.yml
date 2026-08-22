@@ -3,12 +3,22 @@ description: הצגת בעיית משתמש ושיפור תחום.
 title: "[שיפור]: "
 labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: יש לתאר את בעיית המשתמש ללא מידע פרטי של הפרויקט, פרטי גישה, נתיבים, קישורים, זיכרון או ראיות.
   - type: textarea
     id: problem
     attributes:
       label: בעיית המשתמש
     validations:
       required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: אישור פרטיות
+      options:
+        - label: הסרתי מידע פרטי ומזהה של הפרויקט.
+          required: true
   - type: textarea
     id: outcome
     attributes:

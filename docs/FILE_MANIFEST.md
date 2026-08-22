@@ -1,6 +1,6 @@
 # File manifest
 
-This manifest describes the version 1.0.0 Lite release-candidate source repository. A listed human-readable Markdown file has a Hebrew pair unless explicitly marked language-neutral.
+This manifest describes the version `0.9.0-beta` Lite external-validation source repository. A listed human-readable Markdown file has a Hebrew pair unless explicitly marked language-neutral.
 
 ## Entry and starter
 
@@ -62,6 +62,11 @@ Each starter contains one `Live Memory for AI` folder with a read-first card, us
 | `MAINTENANCE_GUIDE*` | Update, validate, repair, upgrade, and uninstall |
 | `TROUBLESHOOTING*` | Meaning and response for each setup/test outcome |
 | `MIGRATION_FROM_DRAFT*` | Recoverable transition from the earlier architecture |
+| `BETA_TESTING*` | Public beta audience, safe project selection, test path, and reporting |
+| `PILOT_GUIDE*` | Independent pilot procedure and fresh-chat scoring |
+| `VALIDATION_PROTOCOL*` | Measures and evidence thresholds for stable-release consideration |
+| `KNOWN_LIMITATIONS*` | Accurate boundary of current beta claims |
+| `RELEASE_CHECKLIST*` | Pre-publication and post-publication release controls |
 | `FILE_MANIFEST*` | This authoritative package and file map |
 
 ### Canonical templates
@@ -97,8 +102,9 @@ Each starter contains one `Live Memory for AI` folder with a read-first card, us
 | `tests/fixtures/missing-file/` | Required-file failure |
 | `tests/fixtures/unresolved-placeholder/` | Unresolved-template failure |
 | `.github/workflows/validate.yml` | Runs localization and validator tests in CI |
-| `.github/ISSUE_TEMPLATE/` | English and Hebrew bug/feature forms |
+| `.github/ISSUE_TEMPLATE/` | English and Hebrew bug, feature, beta-feedback, and pilot forms |
 | `.github/PULL_REQUEST_TEMPLATE*` | English and Hebrew release checklist |
+| `.github/CODEOWNERS` | Assigns repository ownership to `@shayuk` |
 
 ### Example
 

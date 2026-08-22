@@ -1,4 +1,4 @@
-version: 3
+version: 4
 policy: Every human-readable Markdown file is paired; machine and legal files are single.
 locale_suffix: .he.md
 required_control_tokens:

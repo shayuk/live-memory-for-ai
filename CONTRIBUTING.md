@@ -2,7 +2,9 @@
 
 Thank you for helping improve Live Memory for AI.
 
-The repository is preparing its first public release. Issues, usability reports, translations, and proposed changes are welcome. Pull requests may be reviewed during the release-candidate period but must not be merged until the contributor-acceptance process is active.
+Version `0.9.0-beta` is a public external-validation release. Issues, privacy-safe usability reports, translations, public Discussions, and proposed changes are welcome. External pull requests may be discussed and reviewed during beta but must not be merged until the contributor-acceptance process is active.
+
+To test without proposing code, start with [`docs/BETA_TESTING.md`](docs/BETA_TESTING.md). Never attach an active memory folder or real project evidence to a public report.
 
 Before proposing a change:
 
@@ -19,7 +21,7 @@ Do not add empty promised folders. Do not reintroduce Full into the user path un
 
 ## Contributor agreement
 
-The project intends to use the Contributor License Agreement in [`CLA.md`](CLA.md). It is currently a legal-review draft and is not yet active. Before any external contribution is merged, the project owner must approve an effective version and enable a verifiable acceptance mechanism.
+The project intends to use the Contributor License Agreement in [`CLA.md`](CLA.md). It is currently a legal-review draft and is not active. Opening an issue, joining a Discussion, or submitting beta feedback does not require CLA acceptance. Before any external code or content contribution is merged, the project owner must approve an effective version and enable a verifiable acceptance mechanism.
 
 Accepted contributors retain ownership of their contributions and receive Git-history credit. Material contributions may also be acknowledged in release notes or [`AUTHORS.md`](AUTHORS.md).
 

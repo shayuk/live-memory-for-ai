@@ -1,6 +1,17 @@
 # Changelog
 
-## 1.0.0 — private release candidate (2026-08-22)
+## 0.9.0-beta — external-validation release (2026-08-22)
+
+- Reclassified the first public version as a beta so the version claim matches the available evidence.
+- Added public beta, independent pilot, validation-protocol, known-limitations, and release-checklist documentation in English and Hebrew.
+- Added privacy-safe beta feedback and pilot report forms.
+- Separated creator-led field installations from independent external validation.
+- Added public Discussions as the general beta and brand-permission contact path.
+- Updated security reporting, contribution status, repository ownership, and public-release controls.
+- Corrected the creator's Hebrew name to ד״ר שאי אוקרופ across the publication layer.
+- Kept installer schema 1.1 unchanged while setting the product package version to 0.9.0-beta.
+
+## Internal release candidate — unpublished (2026-08-22)
 
 - Adopted AGPL-3.0-only for software code and CC BY-SA 4.0 for human-readable content.
 - Added creator attribution for Dr. Shay Ukrop, citation metadata, notices, and name/brand policy.
@@ -11,7 +22,7 @@
 - Added an end-of-material-action capture rule and evidence-gated item closure.
 - Updated English and Hebrew canonical templates and Lite copies to schema 1.1.
 - Updated installation previews and fresh-chat tests to surface relevant operational items.
-- Public release remains gated by final validation, a successful fresh schema-1.1 pilot, verified CI, secure reporting, and contributor-acceptance activation.
+- This internal candidate was never published as a stable release. Its public successor was deliberately reclassified as `0.9.0-beta` pending independent validation.
 
 ## Earlier UX revision candidate (2026-08-19)
 

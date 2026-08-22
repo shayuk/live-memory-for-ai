@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Live Memory for AI, please cite it using the metadata below."
 title: "Live Memory for AI"
-version: 1.0.0
+version: 0.9.0-beta
 type: software
 authors:
   - family-names: "Ukrop"
