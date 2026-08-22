@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+*.tmp
+_tmp/
+dist/
+coverage/
+**/Live Memory for AI/memory/
+**/Live Memory for AI/evidence/
+.env
+.env.*
+!.env.example

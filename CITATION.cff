@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Live Memory for AI, please cite it using the metadata below."
+title: "Live Memory for AI"
+version: 1.0.0
+type: software
+authors:
+  - family-names: "Ukrop"
+    given-names: "Shay"
+abstract: "A lightweight, human-auditable rolling operational memory for long-running AI-assisted projects."
+license: AGPL-3.0-only
+keywords:
+  - artificial intelligence
+  - operational memory
+  - project continuity
+  - human-auditable
+  - open source
+

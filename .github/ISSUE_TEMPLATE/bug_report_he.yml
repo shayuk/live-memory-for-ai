@@ -1,0 +1,26 @@
+name: דיווח תקלה בעברית
+description: דיווח על בעיה הניתנת לשחזור, ללא מידע פרטי של הפרויקט.
+title: "[תקלה]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: יש להסיר סודות, קישורים פרטיים וראיות אמיתיות לפני השליחה.
+  - type: input
+    id: version
+    attributes:
+      label: גרסת Live Memory
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: שלבי שחזור
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: התוצאה הצפויה והתוצאה שהתקבלה
+    validations:
+      required: true

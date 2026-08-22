@@ -1,0 +1,20 @@
+{
+  "name": "live-memory-for-ai",
+  "version": "1.0.0",
+  "description": "A lightweight, human-auditable rolling operational memory for AI-assisted projects.",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "author": "Shay Ukrop",
+  "scripts": {
+    "validate": "node scripts/validate-live-memory.mjs",
+    "check:i18n": "node scripts/check-localization.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "test": "node --test tests/validator.test.mjs",
+    "check": "npm run check:i18n && npm run check:links && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

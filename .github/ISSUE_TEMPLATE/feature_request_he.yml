@@ -1,0 +1,17 @@
+name: הצעת שיפור בעברית
+description: הצגת בעיית משתמש ושיפור תחום.
+title: "[שיפור]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: בעיית המשתמש
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: התוצאה הרצויה וראיית הקבלה
+    validations:
+      required: true

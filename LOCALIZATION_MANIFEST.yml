@@ -1,0 +1,41 @@
+version: 3
+policy: Every human-readable Markdown file is paired; machine and legal files are single.
+locale_suffix: .he.md
+required_control_tokens:
+  - APPROVE
+  - SETUP BLOCKED
+  - NEEDS REPAIR
+  - PENDING_SYNCHRONIZATION
+  - Status: INSTALLED
+  - INTAKE READY
+  - INTAKE NOT READY
+  - PASS
+  - FAIL
+  - TEMPORARY_CHANGE
+  - RESTORE_REQUIRED
+  - EXPIRING_ACCESS
+  - SUPERSEDED_ARTIFACT
+  - OPEN_LOOP
+  - BLOCKER
+paired_roots:
+  - .
+  - 00_START_HERE
+  - docs
+  - profiles
+  - templates/core
+excluded_language_neutral:
+  - .gitignore
+  - package.json
+  - CITATION.cff
+  - LICENSE
+  - LOCALIZATION_MANIFEST.yml
+  - scripts
+  - tests
+  - .github/workflows
+starter_kits:
+  english: starter-kit/lite/en/Live Memory for AI
+  hebrew: starter-kit/lite/he/Live Memory for AI
+examples:
+  english: examples/fictional-project/en
+  hebrew: examples/fictional-project/he
+
