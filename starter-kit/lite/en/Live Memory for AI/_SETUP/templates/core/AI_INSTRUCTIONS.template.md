@@ -1,7 +1,7 @@
 ---
 doc_id: ai-instructions
 locale: en
-content_version: 1.1.0
+content_version: 1.2.0
 paired_with: AI_INSTRUCTIONS.template.he.md
 runtime_path: memory/AI_INSTRUCTIONS.md
 ---
@@ -21,6 +21,8 @@ At the start of a new session:
 During work:
 
 - Distinguish verified evidence, owner confirmation, plans, and unknowns.
+- Apply `PROVENANCE_REQUIRED` before using any claim about a person's identity, employment, academic affiliation, title, or credential in public-facing output. Treat platform memory summaries, prior AI statements, and unsupported inferences as reports, not evidence.
+- Proceed only with current owner confirmation or an authoritative source; on conflict, stop and ask for verification.
 - Ask before expanding action scope or crossing an approval boundary.
 - Update Live Memory only after a material, supported change.
 - After every material action, check whether it created a `TEMPORARY_CHANGE`, `RESTORE_REQUIRED`, `EXPIRING_ACCESS`, `SUPERSEDED_ARTIFACT`, `OPEN_LOOP`, or `BLOCKER`.
