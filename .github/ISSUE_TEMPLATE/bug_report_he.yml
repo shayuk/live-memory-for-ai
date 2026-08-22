@@ -24,3 +24,10 @@ body:
       label: התוצאה הצפויה והתוצאה שהתקבלה
     validations:
       required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: אישור פרטיות
+      options:
+        - label: הסרתי פרטי גישה, נתיבים וקישורים פרטיים, זיכרון פעיל, ראיות ומידע מזהה של הפרויקט.
+          required: true

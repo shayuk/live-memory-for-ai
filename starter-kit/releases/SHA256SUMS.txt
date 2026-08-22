@@ -1,2 +1,2 @@
-262316b223c51a937fc108428f6af5ecaf3e03e8fbd8bedde00d7f41035fd408  live-memory-lite-en.zip
-ff9a2d777d55190f3ff8219b53872a836c259700c524ea09e493539de8d87534  live-memory-lite-he.zip
+440f1834ee0facc30db2d135c3c889f1bb13c0ed6fe383a6a2f0b47325d7c663  live-memory-lite-en.zip
+f467903944f3db723962ee09e182c89038e0dabfde8fd6029a02c60701614d5c  live-memory-lite-he.zip

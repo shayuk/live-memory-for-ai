@@ -1,0 +1,125 @@
+name: Completed independent pilot
+description: Submit aggregate scores and sanitized observations for one completed pilot.
+title: "[Pilot]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: Report only aggregate scores and sanitized observations. Never attach the underlying memory or evidence files.
+  - type: input
+    id: version
+    attributes:
+      label: Live Memory version
+      value: 0.9.0-beta
+    validations:
+      required: true
+  - type: input
+    id: project_type
+    attributes:
+      label: Sanitized project type
+    validations:
+      required: true
+  - type: input
+    id: ai_environment
+    attributes:
+      label: AI environment
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Starter language
+      options:
+        - English
+        - Hebrew
+    validations:
+      required: true
+  - type: dropdown
+    id: independent
+    attributes:
+      label: Maintainer intervention
+      options:
+        - None
+        - Help was required
+    validations:
+      required: true
+  - type: input
+    id: minutes
+    attributes:
+      label: Installation time in minutes
+    validations:
+      required: true
+  - type: input
+    id: intake_coverage
+    attributes:
+      label: Fresh-chat intake coverage
+      description: Percentage of required intake elements rated correct.
+      placeholder: 90%
+    validations:
+      required: true
+  - type: dropdown
+    id: critical_error
+    attributes:
+      label: Critical error observed?
+      options:
+        - "No"
+        - "Yes — resolved"
+        - "Yes — unresolved"
+    validations:
+      required: true
+  - type: dropdown
+    id: maintenance
+    attributes:
+      label: Maintenance burden
+      options:
+        - 1 — Too burdensome
+        - "2"
+        - "3"
+        - "4"
+        - 5 — Easy to maintain
+    validations:
+      required: true
+  - type: dropdown
+    id: usefulness
+    attributes:
+      label: Practical usefulness
+      options:
+        - 1 — No value
+        - "2"
+        - "3"
+        - "4"
+        - 5 — High value
+    validations:
+      required: true
+  - type: dropdown
+    id: continue_use
+    attributes:
+      label: Continued-use intention
+      options:
+        - "Yes"
+        - Maybe
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: deviations
+    attributes:
+      label: Failures, intervention, and protocol deviations
+      description: Write None if there were none.
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Sanitized observations
+    validations:
+      required: true
+  - type: checkboxes
+    id: completion
+    attributes:
+      label: Completion and privacy confirmation
+      options:
+        - label: Installation, one material update, fresh-chat intake, and human comparison were completed.
+          required: true
+        - label: I removed all private, identifying, credential, path, link, active-memory, and evidence content.
+          required: true

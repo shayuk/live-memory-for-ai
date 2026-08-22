@@ -1,0 +1,100 @@
+name: Public beta feedback
+description: Report a privacy-safe installation and use experience.
+title: "[Beta feedback]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: Do not include real project names, active memory files, evidence text, private paths, credentials, or private links.
+  - type: input
+    id: version
+    attributes:
+      label: Live Memory version
+      value: 0.9.0-beta
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Starter language
+      options:
+        - English
+        - Hebrew
+    validations:
+      required: true
+  - type: input
+    id: ai_environment
+    attributes:
+      label: AI environment
+      description: Product or workspace type only; do not include a private link.
+    validations:
+      required: true
+  - type: input
+    id: project_type
+    attributes:
+      label: Sanitized project type
+      placeholder: Academic website, small software prototype, course design
+    validations:
+      required: true
+  - type: dropdown
+    id: installation
+    attributes:
+      label: Installation outcome
+      options:
+        - Completed independently
+        - Completed with maintainer help
+        - Partially completed
+        - Failed
+    validations:
+      required: true
+  - type: input
+    id: minutes
+    attributes:
+      label: Approximate installation time in minutes
+  - type: dropdown
+    id: fresh_chat
+    attributes:
+      label: Fresh-chat memory check
+      options:
+        - Passed
+        - Partially passed
+        - Failed
+        - Not run
+    validations:
+      required: true
+  - type: dropdown
+    id: usefulness
+    attributes:
+      label: Practical usefulness
+      options:
+        - 1 — No value
+        - "2"
+        - "3"
+        - "4"
+        - 5 — High value
+    validations:
+      required: true
+  - type: dropdown
+    id: continue_use
+    attributes:
+      label: Would you continue using it?
+      options:
+        - "Yes"
+        - Maybe
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Friction, errors, and useful parts
+      description: Describe observations only. Remove identifying project content.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed private, identifying, regulated, credential, path, link, memory, and evidence data.
+          required: true

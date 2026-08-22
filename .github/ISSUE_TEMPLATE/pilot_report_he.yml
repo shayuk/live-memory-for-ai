@@ -1,0 +1,125 @@
+name: פיילוט עצמאי שהושלם
+description: שליחת ציונים מצרפיים ותצפיות מנוקות מפיילוט אחד שהושלם.
+title: "[פיילוט]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: יש לדווח רק ציונים מצרפיים ותצפיות מנוקות. אין לצרף את קובצי הזיכרון או הראיות שעליהם התבססה הבדיקה.
+  - type: input
+    id: version
+    attributes:
+      label: גרסת Live Memory
+      value: 0.9.0-beta
+    validations:
+      required: true
+  - type: input
+    id: project_type
+    attributes:
+      label: סוג פרויקט מנוקה
+    validations:
+      required: true
+  - type: input
+    id: ai_environment
+    attributes:
+      label: סביבת AI
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: שפת ערכת ההתחלה
+      options:
+        - עברית
+        - אנגלית
+    validations:
+      required: true
+  - type: dropdown
+    id: independent
+    attributes:
+      label: התערבות מתחזק
+      options:
+        - לא הייתה
+        - נדרשה עזרה
+    validations:
+      required: true
+  - type: input
+    id: minutes
+    attributes:
+      label: זמן התקנה בדקות
+    validations:
+      required: true
+  - type: input
+    id: intake_coverage
+    attributes:
+      label: כיסוי הקליטה בשיחה חדשה
+      description: אחוז רכיבי הקליטה הנדרשים שסומנו כנכונים.
+      placeholder: 90%
+    validations:
+      required: true
+  - type: dropdown
+    id: critical_error
+    attributes:
+      label: האם נצפתה שגיאה קריטית?
+      options:
+        - לא
+        - כן — נפתרה
+        - כן — לא נפתרה
+    validations:
+      required: true
+  - type: dropdown
+    id: maintenance
+    attributes:
+      label: עומס תחזוקה
+      options:
+        - 1 — מכביד מדי
+        - "2"
+        - "3"
+        - "4"
+        - 5 — קל לתחזוקה
+    validations:
+      required: true
+  - type: dropdown
+    id: usefulness
+    attributes:
+      label: תועלת מעשית
+      options:
+        - 1 — ללא ערך
+        - "2"
+        - "3"
+        - "4"
+        - 5 — ערך גבוה
+    validations:
+      required: true
+  - type: dropdown
+    id: continue_use
+    attributes:
+      label: כוונה להמשיך להשתמש
+      options:
+        - כן
+        - אולי
+        - לא
+    validations:
+      required: true
+  - type: textarea
+    id: deviations
+    attributes:
+      label: כשלים, התערבות וחריגות מהפרוטוקול
+      description: אם לא היו, יש לכתוב „לא היו”.
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: תצפיות מנוקות
+    validations:
+      required: true
+  - type: checkboxes
+    id: completion
+    attributes:
+      label: אישור השלמה ופרטיות
+      options:
+        - label: הושלמו התקנה, עדכון מהותי אחד, קליטה בשיחה חדשה והשוואה אנושית.
+          required: true
+        - label: הסרתי כל מידע פרטי, מזהה, פרטי גישה, נתיבים, קישורים, זיכרון פעיל ותוכן ראיות.
+          required: true

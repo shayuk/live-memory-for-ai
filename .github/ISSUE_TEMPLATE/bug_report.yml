@@ -24,3 +24,10 @@ body:
       label: Expected and actual result
     validations:
       required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed credentials, private paths, links, active memory, evidence, and identifying project data.
+          required: true

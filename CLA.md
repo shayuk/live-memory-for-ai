@@ -1,6 +1,9 @@
 # Contributor License Agreement — review draft
 
-**Status:** pre-release legal-review draft. Contributions may be discussed and reviewed, but must not be merged under this agreement until the project owner marks an effective date and enables a verifiable acceptance process.
+**Draft version:** 0.1  
+**Effective date:** Not active
+
+**Status:** inactive legal-review draft. Contributions may be discussed and reviewed, but must not be merged under this agreement until the project owner marks an effective date and enables a verifiable acceptance process.
 
 This Contributor License Agreement ("Agreement") is between the individual or entity submitting a Contribution ("You") and Shay Ukrop, owner of Live Memory for AI ("Project Owner").
 
@@ -35,5 +38,4 @@ You are not required to provide support. The Project Owner is not required to us
 
 A contribution-acceptance mechanism will record the contributor's identity, the Agreement version, and affirmative acceptance before merge. A pull request or issue submission alone does not activate this draft Agreement.
 
-This draft should be reviewed by qualified counsel before activation.
-
+This draft should be reviewed by qualified counsel before activation. Beta use, issue reports, and public discussion do not require acceptance of this draft.
