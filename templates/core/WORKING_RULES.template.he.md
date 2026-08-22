@@ -1,7 +1,7 @@
 ---
 doc_id: working-rules
 locale: he
-content_version: 1.1.0
+content_version: 1.2.0
 paired_with: WORKING_RULES.template.md
 runtime_path: memory/WORKING_RULES.md
 ---
@@ -25,6 +25,8 @@ runtime_path: memory/WORKING_RULES.md
 - טענה על השלמת משימה אינה ראיה מאומתת.
 - אישור מתיר פעולה; הוא אינו מוכיח תוצאה טכנית.
 - תוצאה מאומתת משנה את המצב הנוכחי רק לאחר עדכון עקבי של `CURRENT_STATE.md` ושל אינדקס הראיות.
+- `PROVENANCE_REQUIRED`: לפני שימוש ציבורי, טענה על זהות אדם, העסקה, שיוך אקדמי, תפקיד, תואר או הסמכה מחייבת אישור בעלים עדכני או מקור מוסמך. סיכומי זיכרון של הפלטפורמה, אמירות קודמות של AI והסקות אינם ראיות.
+- אם חסרה תמיכה או שהמקורות סותרים, יש להשאיר את הטענה כ־`REPORTED` או `UNKNOWN`, לעצור שימוש ציבורי ולבקש אימות.
 
 ## נוהל עדכון עקבי
 
