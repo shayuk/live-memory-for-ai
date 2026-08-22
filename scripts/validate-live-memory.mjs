@@ -147,12 +147,14 @@ export function validateInstallation(liveMemoryRoot) {
     const ai = readText(aiPath);
     if (!/(operational watchlist|רשימת המעקב התפעולית)/i.test(ai)) errors.push('AI_INSTRUCTIONS does not require operational-watchlist intake.');
     if (!/(after every material action|לאחר כל פעולה מהותית)/i.test(ai)) errors.push('AI_INSTRUCTIONS does not require an end-of-action operational check.');
+    if (!ai.includes('PROVENANCE_REQUIRED')) errors.push('AI_INSTRUCTIONS does not require provenance for public identity claims.');
   }
 
   const rulesPath = path.join(root, 'memory/WORKING_RULES.md');
   if (fs.existsSync(rulesPath)) {
     const rules = readText(rulesPath);
     if (!/(operational watchlist|רשימת המעקב התפעולית)/i.test(rules)) errors.push('WORKING_RULES does not govern operational-watchlist updates.');
+    if (!rules.includes('PROVENANCE_REQUIRED')) errors.push('WORKING_RULES does not require provenance for public identity claims.');
   }
 
   const indexPath = path.join(root, 'memory/INDEX.md');
