@@ -65,7 +65,11 @@ for (const [enName, heName] of [
   ['CONTRIBUTING.md', 'CONTRIBUTING.he.md'],
   ['SECURITY.md', 'SECURITY.he.md'],
   ['CODE_OF_CONDUCT.md', 'CODE_OF_CONDUCT.he.md'],
-  ['LICENSE_PENDING.md', 'LICENSE_PENDING.he.md'],
+  ['LICENSE-CONTENT.md', 'LICENSE-CONTENT.he.md'],
+  ['AUTHORS.md', 'AUTHORS.he.md'],
+  ['NOTICE.md', 'NOTICE.he.md'],
+  ['CLA.md', 'CLA.he.md'],
+  ['TRADEMARKS.md', 'TRADEMARKS.he.md'],
 ]) {
   if (!fs.existsSync(path.join(repoRoot, enName)) || !fs.existsSync(path.join(repoRoot, heName))) {
     errors.push(`Missing root pair: ${enName} / ${heName}`);

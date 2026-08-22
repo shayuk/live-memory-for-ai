@@ -50,5 +50,5 @@ Preferred citation:
 
 ## Status
 
-Version 1.0.0 private release candidate. Licensing and attribution are defined. Public release remains gated by final privacy/readback validation, one successful fresh schema-1.1 installation and intake pilot, verified CI, and activation of a secure reporting and contributor-acceptance process.
+Version 1.0.0 private release candidate. Licensing and attribution are defined, and the owner confirms that real-project field installations already exceed the three-pilot numeric threshold. Public release remains gated by final privacy/readback validation, a documented privacy-safe evidence set for at least three qualifying pilots, verified CI, and activation of a secure reporting and contributor-acceptance process.
 

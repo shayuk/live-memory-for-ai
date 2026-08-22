@@ -37,5 +37,5 @@ Lite installs in five user actions: choose a safe project root, copy one folder,
 
 Installation passes only when all runtime files exist, placeholders are resolved, paths and IDs resolve, focus/action cardinality is valid, watchlist fields are complete, cross-file state is consistent, and a fresh chat reconstructs the material state and relevant operational risks without mutation.
 
-Public release requires the approved AGPL-3.0-only and CC BY-SA 4.0 license files, a secure public reporting channel, a populated validation suite, privacy review, and at least three external usability pilots.
+Public release requires the approved AGPL-3.0-only and CC BY-SA 4.0 license files, a secure public reporting channel, a populated validation suite, privacy review, and privacy-safe documented evidence from at least three qualifying real-project usability pilots. Already-completed qualifying pilots count; redundant new pilots are not required merely to satisfy the number.
 
