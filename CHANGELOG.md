@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added a `PROVENANCE_REQUIRED` gate for public-facing identity, employment, academic-affiliation, title, and credential claims.
+- Platform memory summaries, prior AI statements, and unsupported inferences are explicitly treated as reports rather than evidence.
+- Strengthened validation and bilingual starter templates so missing provenance rules fail automated checks.
+
 ## 0.9.0-beta — external-validation release (2026-08-22)
 
 - Reclassified the first public version as a beta so the version claim matches the available evidence.
